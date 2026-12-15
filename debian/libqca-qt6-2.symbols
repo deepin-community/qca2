@@ -1718,15 +1718,8 @@ libqca-qt6.so.2 libqca-qt6-2 #MINVER#
  _ZNK3QCA9SafeTimer7Private10metaObjectEv@Base 2.3.6
  _ZNK3QCA9SafeTimer8intervalEv@Base 2.3.6
  _ZNK3QCA9SafeTimer8isActiveEv@Base 2.3.6
- (optional=templinst)_ZNKSt8_Rb_treeI7QStringSt4pairIKS0_8QVariantESt10_Select1stIS4_ESt4lessIS0_ESaIS4_EE4findERS2_@Base 2.3.6
- (optional=templinst)_ZNKSt8_Rb_treeIN3QCA19CertificateInfoTypeESt4pairIKS1_7QStringESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE11equal_rangeERS3_@Base 2.3.6
- (optional=templinst)_ZNKSt8_Rb_treeIN3QCA19CertificateInfoTypeESt4pairIKS1_7QStringESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE4findERS3_@Base 2.3.6
- (optional=templinst)_ZNSt8_Rb_treeI7QStringSt4pairIKS0_8QVariantESt10_Select1stIS4_ESt4lessIS0_ESaIS4_EE16_M_insert_uniqueIS4_EES1_ISt17_Rb_tree_iteratorIS4_EbEOT_@Base 2.3.6
- (optional=templinst)_ZNSt8_Rb_treeIN3QCA19CertificateInfoTypeESt4pairIKS1_7QStringESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE11equal_rangeERS3_@Base 2.3.6
- (optional=templinst)_ZNSt8_Rb_treeIN3QCA19CertificateInfoTypeESt4pairIKS1_7QStringESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE21_M_insert_equal_lowerIRKS5_EESt17_Rb_tree_iteratorIS5_EOT_@Base 2.3.9
  (optional=templinst|arch=i386)_ZNSt8_Rb_treeIN3QCA19CertificateInfoTypeESt4pairIKS1_7QStringESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE21_M_insert_equal_lowerIS5_EESt17_Rb_tree_iteratorIS5_EOT_@Base 2.3.6
- (optional=templinst)_ZNSt8_Rb_treeIN3QCA19CertificateInfoTypeESt4pairIKS1_7QStringESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE28_M_get_insert_hint_equal_posESt23_Rb_tree_const_iteratorIS5_ERS3_@Base 2.3.6
- (optional=templinst|arch=i386)_ZSt19piecewise_construct@Base 2.3.9
+ (optional=templinst)_ZSt19piecewise_construct@Base 2.3.9
  _ZTIN3QCA10CRLContextE@Base 2.3.6
  _ZTIN3QCA10CSRContextE@Base 2.3.6
  _ZTIN3QCA10DSAContextE@Base 2.3.6
@@ -1744,7 +1737,6 @@ libqca-qt6.so.2 libqca-qt6-2 #MINVER#
  _ZTIN3QCA10TokenAskerE@Base 2.3.6
  _ZTIN3QCA11CertContextE@Base 2.3.6
  _ZTIN3QCA11CertificateE@Base 2.3.6
- _ZTIN3QCA11DHPublicKeyE@Base 2.3.6
  _ZTIN3QCA11HKDFContextE@Base 2.3.6
  _ZTIN3QCA11HashContextE@Base 2.3.6
  _ZTIN3QCA11InfoContextE@Base 2.3.6
@@ -1754,25 +1746,20 @@ libqca-qt6.so.2 libqca-qt6-2 #MINVER#
  _ZTIN3QCA11SASLContextE@Base 2.3.6
  _ZTIN3QCA11SecureLayerE@Base 2.3.6
  _ZTIN3QCA12BasicContextE@Base 2.3.6
- _ZTIN3QCA12DHPrivateKeyE@Base 2.3.6
- _ZTIN3QCA12DSAPublicKeyE@Base 2.3.6
  _ZTIN3QCA12EventHandler7PrivateE@Base 2.3.6
  _ZTIN3QCA12EventHandlerE@Base 2.3.6
  _ZTIN3QCA12KeyGenerator7PrivateE@Base 2.3.6
  _ZTIN3QCA12KeyGeneratorE@Base 2.3.6
- _ZTIN3QCA12RSAPublicKeyE@Base 2.3.6
  _ZTIN3QCA12Synchronizer7PrivateE@Base 2.3.6
  _ZTIN3QCA12SynchronizerE@Base 2.3.6
  _ZTIN3QCA13CipherContextE@Base 2.3.6
  _ZTIN3QCA13ConsolePrompt7PrivateE@Base 2.3.6
  _ZTIN3QCA13ConsolePromptE@Base 2.3.6
- _ZTIN3QCA13DSAPrivateKeyE@Base 2.3.6
  _ZTIN3QCA13KeyStoreEntryE@Base 2.3.6
  _ZTIN3QCA13PGPKeyContextE@Base 2.3.6
  _ZTIN3QCA13PKCS12ContextE@Base 2.3.6
  _ZTIN3QCA13PasswordAsker7PrivateE@Base 2.3.6
  _ZTIN3QCA13PasswordAskerE@Base 2.3.6
- _ZTIN3QCA13RSAPrivateKeyE@Base 2.3.6
  _ZTIN3QCA13RandomContextE@Base 2.3.6
  _ZTIN3QCA13SecureMessage7PrivateE@Base 2.3.6
  _ZTIN3QCA13SecureMessageE@Base 2.3.6
@@ -1953,12 +1940,10 @@ libqca-qt6.so.2 libqca-qt6-2 #MINVER#
  _ZTVN3QCA10SyncThreadE@Base 2.3.6
  _ZTVN3QCA10TLSContextE@Base 2.3.6
  _ZTVN3QCA10TLSSessionE@Base 2.3.6
- _ZTVN3QCA10TextFilterE@Base 2.3.6
  _ZTVN3QCA10TokenAsker7PrivateE@Base 2.3.6
  _ZTVN3QCA10TokenAskerE@Base 2.3.6
  _ZTVN3QCA11CertContextE@Base 2.3.6
  _ZTVN3QCA11CertificateE@Base 2.3.6
- _ZTVN3QCA11DHPublicKeyE@Base 2.3.6
  _ZTVN3QCA11HKDFContextE@Base 2.3.6
  _ZTVN3QCA11HashContextE@Base 2.3.6
  _ZTVN3QCA11InfoContextE@Base 2.3.6
@@ -1968,25 +1953,20 @@ libqca-qt6.so.2 libqca-qt6-2 #MINVER#
  _ZTVN3QCA11SASLContextE@Base 2.3.6
  _ZTVN3QCA11SecureLayerE@Base 2.3.6
  _ZTVN3QCA12BasicContextE@Base 2.3.6
- _ZTVN3QCA12DHPrivateKeyE@Base 2.3.6
- _ZTVN3QCA12DSAPublicKeyE@Base 2.3.6
  _ZTVN3QCA12EventHandler7PrivateE@Base 2.3.6
  _ZTVN3QCA12EventHandlerE@Base 2.3.6
  _ZTVN3QCA12KeyGenerator7PrivateE@Base 2.3.6
  _ZTVN3QCA12KeyGeneratorE@Base 2.3.6
- _ZTVN3QCA12RSAPublicKeyE@Base 2.3.6
  _ZTVN3QCA12Synchronizer7PrivateE@Base 2.3.6
  _ZTVN3QCA12SynchronizerE@Base 2.3.6
  _ZTVN3QCA13CipherContextE@Base 2.3.6
  _ZTVN3QCA13ConsolePrompt7PrivateE@Base 2.3.6
  _ZTVN3QCA13ConsolePromptE@Base 2.3.6
- _ZTVN3QCA13DSAPrivateKeyE@Base 2.3.6
  _ZTVN3QCA13KeyStoreEntryE@Base 2.3.6
  _ZTVN3QCA13PGPKeyContextE@Base 2.3.6
  _ZTVN3QCA13PKCS12ContextE@Base 2.3.6
  _ZTVN3QCA13PasswordAsker7PrivateE@Base 2.3.6
  _ZTVN3QCA13PasswordAskerE@Base 2.3.6
- _ZTVN3QCA13RSAPrivateKeyE@Base 2.3.6
  _ZTVN3QCA13RandomContextE@Base 2.3.6
  _ZTVN3QCA13SecureMessage7PrivateE@Base 2.3.6
  _ZTVN3QCA13SecureMessageE@Base 2.3.6
